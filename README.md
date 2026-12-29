@@ -1,0 +1,2 @@
+# A-Multi-Agent-Framework-for-Hallucination-Free-Verified-AI-Answers
+An AI-powered system that uses six specialized agents—Query Understanding, Retrieval, Answer Generation, Fact Verification, Source &amp; Consistency Checking, and Final Verification—to improve answer reliability. It combines NLP, RAG, LLMs to retrieve evidence, detect contradictions, provide verified answers and confidence scores.
